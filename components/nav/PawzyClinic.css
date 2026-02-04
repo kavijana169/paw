@@ -1,0 +1,355 @@
+/* GENERAL */
+.clinic-container {
+  font-family: "Poppins", sans-serif;
+ background: #e6ddff;
+  color: #2c2c2c;
+}
+
+/* HERO */
+.clinic-hero {
+  background: linear-gradient(135deg, #c7b9ff, #e7dfff);
+  padding: 100px ;
+  text-align: center;
+  border-bottom-left-radius: 60px;
+  border-bottom-right-radius: 60px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  background-image: url('https://i.pinimg.com/1200x/bb/f0/40/bbf04028587621b681377b48acc25542.jpg');
+    background-size: cover;
+  background-position: center;
+  margin-top: 70px;
+  
+}
+
+.hero-text h1 {
+  font-size: 45px;
+color: #3a2d7d;
+  margin-left: 280px;
+
+}
+
+.hero-text p {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #3a2d7d;
+  margin-left: 300px;
+  margin-bottom: 200px;
+  font-weight: bold;
+}
+
+/* SERVICES */
+.clinic-services {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.clinic-services h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #3a2d7d;
+  margin-top: 20px;
+  
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 50px;
+ 
+}
+
+.service-item {
+  background: #2C2353;
+ padding: 20px 80px;     /* card size reduce */
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+   margin-top: 20px;
+}
+
+.service-item:hover {
+  transform: translateY(-8px);
+}
+
+.service-icon {
+  font-size: 30px;
+  
+}
+#si{
+  font-size: 40px;
+}
+
+.service-item h4 {
+  margin: 15px 0;
+  font-size: 20px;
+    color: #f3f1ff; 
+    padding-top: 10px;
+}
+
+/* BUTTONS */
+.book-btn,
+.more-btn {
+  
+  padding: 10px 22px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+ 
+}
+
+.book-btn {
+ background: #ffffff;
+  color: #2f295e;
+    box-shadow: none;
+    margin-top: 2px;
+    
+}
+
+.book-btn:hover {
+  background: linear-gradient(135deg, #c7b9ff, #e7dfff);
+    box-shadow: none;
+}
+
+.more-btn {
+  background: #ece9ff;
+  color: #2f295e;
+      
+}
+
+.more-btn:hover {
+  background: linear-gradient(135deg, #c7b9ff, #e7dfff);
+  border: 1px solid #ffffff;
+}
+
+/* STAFF */
+.clinic-staff {
+  padding: 70px 20px;
+background: #e6ddff;
+  text-align: center;
+}
+
+.clinic-staff h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #3a2d7d;
+}
+
+.staff-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.staff-card {
+  background: #2C2353;
+  padding: 25px 20px;
+  border-radius: 22px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+margin-top: 20px;
+}
+
+.staff-img-wrapper {
+  width: 120px;
+  height: 150px;
+  margin: auto;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #ddd;
+   animation: softPulse 3s ease-in-out infinite;
+  
+}
+
+/* FACE SOFT EFFECT */
+.staff-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: blur(0.6px) brightness(1.05) contrast(0.95);
+}
+
+.staff-card h4 {
+  margin-top: 17px;
+  font-size: 18px;
+    color: #ffffff;
+
+
+}
+
+.staff-card p {
+  font-size: 14px;
+   color: #d6d2ff;
+}
+
+
+/* ================= PAGE FADE-IN ================= */
+/* .clinic-container {
+  animation: pageFade 0.9s ease forwards;
+} */
+
+@keyframes pageFade {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.scroll-animate.image {
+  transform: translateY(40px) scale(0.92);
+}
+
+.scroll-animate.image.show {
+  transform: translateY(0) scale(1);
+}
+
+
+/* ================= HERO TEXT ANIMATION ================= */
+.hero-text h1 {
+  animation: slideDown 1s ease forwards;
+}
+
+.hero-text p {
+  animation: fadeUp 1.2s ease forwards;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= SERVICE CARD FLOAT ================= */
+/* .service-item {
+  animation: cardFade 0.8s ease forwards;
+} */
+
+@keyframes cardFade {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ICON PULSE */
+.service-icon {
+  animation: pulse 2.5s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.12);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* ================= STAFF IMAGE FLOAT ================= */
+/* .staff-img-wrapper {
+  animation: float 4s ease-in-out infinite;
+} */
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* STAFF CARD HOVER LIFT */
+.staff-card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.staff-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.3);
+}
+
+
+/* ================= SCROLL BASE ================= */
+.scroll-animate {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 0.9s ease;
+}
+
+.scroll-animate.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* SERVICE CARD DELAY FEEL */
+.service-item.scroll-animate {
+  transition-delay: 0.2s;
+}
+
+/* STAFF CARD */
+.staff-card.scroll-animate {
+  transition-delay: 0.3s;
+}
+
+/* HERO SOFT */
+.clinic-hero.scroll-animate {
+  transform: scale(0.96);
+}
+
+.clinic-hero.scroll-animate.show {
+  transform: scale(1);
+}
+
+
+@keyframes softPulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+
+.staff-img-wrapper {
+  box-shadow: 0 0 0 rgba(255,255,255,0);
+}
+
+
+
+/* responsive */
+
+

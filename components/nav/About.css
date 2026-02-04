@@ -1,0 +1,591 @@
+.about-banner {
+  width: 100%;
+  height: 100vh; /* Ungaluku yetha mathiri height mathikonga */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  
+  /* Textured Background - Intha image path-ai unga noise pattern-uku mathikonga */
+  position: relative;
+  overflow: hidden;
+  background-color: #f1ede8;
+ 
+  
+}
+.body{
+      background-image: url("https://i.pinimg.com/736x/5a/dc/eb/5adcebcc34f50e5d6dfd054dd53bf939.jpg");
+}
+
+.about-banner-content h1 {
+  font-size: 80px; /* Big Bold Text */
+  color: #2B2353;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+.breadcrumb {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #2B2353;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.breadcrumb a {
+  text-decoration: none;
+  color: #2B2353;
+  transition: color 0.3s;
+}
+
+.breadcrumb a:hover {
+  color: #8971ff;
+}
+
+.separator {
+  color: #2B2353;
+  margin: 0 5px;
+}
+
+.current {
+  color: #2B2353;
+}
+
+/* Scroll Animation class (already unga App.js-la irunthu trigger aagum) */
+.about-banner-content {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 1s forwards ease-out;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* ---2nd--- */
+.welcome-container {
+    position: relative;
+    padding: 100px 8%;
+    overflow: hidden;
+    min-height: 80vh;
+}
+
+
+.welcome-content {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    z-index: 2;
+    
+}
+
+/* --- IMAGE GRID (LEFT) --- */
+.image-grid-container {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.grid-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 4px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: transform 0.4s ease;
+}
+
+.grid-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+/* Staggered Heights (As per image) */
+.item-1 { height: 200px; }
+.item-2 { height: 400px; grid-row: span 2; }
+.item-3 { height: 350px; }
+.item-4 { height: 180px; }
+
+/* Hover Effect */
+.grid-item:hover img {
+    transform: scale(1.1);
+}
+
+.hover-text {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: white;
+    font-size: 1.5rem;
+    max-width: 150px;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+.grid-item:hover .hover-text {
+    opacity: 1;
+}
+
+/* --- TEXT CONTENT (RIGHT) --- */
+.text-container {
+    flex: 1.2;
+    position: relative; /* Ithe must! Appo thaan background ulla ukkarum */
+    padding: 40px;      /* Content-kum background-kum gap iruka */
+    z-index: 1;         /* Text mela iruka */
+}
+
+
+.tagline {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #2B2353; /* Brownish color */
+    letter-spacing: 2px;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 10px;
+    margin-top: 50px;
+    
+}
+
+.tagline .line {
+    width: 40px;
+    height: 2px;
+    background-color: #2B2353;
+}
+
+.welcome-title {
+    font-size: 4rem;
+    color: #2B2353;
+    line-height: 1;
+    margin-bottom: 25px;
+}
+
+.highlight {
+    position: relative;
+    display: inline-block;
+}
+
+/* The Animated Underline for PETHUB */
+.highlight::after {
+    content: "";
+    position: absolute;
+    bottom: 5px;
+    left: 0;
+    width: 0;
+    height: 8px;
+    background-color: #2B2353; /* Orange brush color */
+    z-index: -1;
+    border-radius: 10px;
+    animation: brushDraw 1.5s forwards 1s;
+}
+
+@keyframes brushDraw {
+    to { width: 100%; }
+}
+
+.description {
+    color: #2B2353;
+    font-size: 1.1rem;
+    margin-bottom: 35px;
+    font-weight: bold;
+}
+
+.get-started-btn {
+    background-color: #2B2353;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: 0.3s ease;
+}
+
+.get-started-btn:hover {
+    background-color: #B09FE2;
+    transform: translateX(5px);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .welcome-content {
+        flex-direction: column;
+    }
+}
+
+
+
+/* --- GRID LAYOUT FIX --- */
+.image-grid-container {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 equal columns */
+    grid-template-rows: auto auto auto;
+    gap: 40px;
+}
+
+.item-1 { grid-column: 1; grid-row: 1; height: 250px; }
+.item-2 { grid-column: 2; grid-row: 1 / span 2; height: 450px; } /* Puppy Love is long */
+.item-3 { grid-column: 1; grid-row: 2 / span 2; height: 400px; }
+.item-4 { 
+    grid-column: 2; 
+    grid-row: 3; 
+    height: 200px; 
+    margin-top: -30px; /* Bulldog shifted up/right slightly to align with Puppy Love bottom */
+}
+
+/* --- BRUSH LINE ANIMATION --- */
+.pethub-highlight {
+    position: relative;
+    display: inline-block;
+}
+
+.brush-svg {
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 100%;
+    height: 25px;
+}
+
+.brush-svg path {
+    stroke-dasharray: 200;
+    stroke-dashoffset: 200;
+    animation: drawLine 1.5s ease-out forwards;
+    animation-delay: 0.8s;
+}
+
+@keyframes drawLine {
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+/* --- TEXT ELEMENTS --- */
+.orange-dash {
+    width: 50px;
+    height: 2px;
+    background: #2B2353;
+}
+
+.welcome-title {
+    font-size: 5rem;
+    font-weight: 900;
+    letter-spacing: -1px;
+    text-transform: uppercase;
+}
+
+
+/* ---3rd--- */
+
+.advisors-section {
+  padding: 100px 8%;
+  background-color: #f1ede8; /* Cream background like screenshot */
+  position: relative;
+}
+
+/* Header Styles */
+.advisors-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 60px;
+}
+
+.advisor-tag {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #2B2353;
+  font-weight: 600;
+  letter-spacing: 2px;
+  font-size: 14px;
+}
+
+.orange-line {
+  width: 35px;
+  height: 2px;
+  background-color: #2B2353;
+}
+
+.advisor-title {
+  font-size: 50px;
+  margin: 15px 0;
+  color: #2B2353;
+}
+
+.advisor-desc {
+  color: #2B2353;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.career-btn {
+  background-color: #2B2353;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.career-btn:hover {
+  background-color: #B09FE2;
+}
+
+/* Grid Styles */
+.advisors-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.advisor-card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.4s ease;
+}
+
+.image-wrapper {
+  position: relative;
+  height: 450px; /* Card height */
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+/* The White Box at Bottom */
+.info-box {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px); /* Initially slightly down */
+  background: white;
+  width: 85%;
+  padding: 20px 10px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  z-index: 2;
+  transition: transform 0.4s ease;
+}
+
+.info-box h4 {
+  margin: 0;
+  color: #2B2353;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.info-box p {
+  margin: 5px 0 0;
+  color: #6654c3;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Hover Effects */
+.advisor-card:hover img {
+  transform: scale(1.05);
+}
+
+.advisor-card:hover .info-box {
+  transform: translateX(-50%) translateY(-20px); /* Box moves up on hover */
+}
+
+/* Scroll Animation classes from your App.js */
+.scroll-animate {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease-out;
+}
+
+.scroll-animate.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .advisors-grid { grid-template-columns: repeat(2, 1fr); }
+  .advisors-header { flex-direction: column; align-items: flex-start; gap: 20px; }
+}
+
+
+
+/* ---4th--- */
+/* --- UNIQUE ABOUT FOOTER STYLES --- */
+.abt-footer-wrapper {
+    width: 100%;
+    background-color: #b7a1e0cd; /* Ungaloda purple-tint color */
+    display: flex;
+    justify-content: center;
+}
+
+.abt-footer-inner {
+    width: 100%;
+    max-width: 1400px;
+    padding: 80px 50px 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.abt-footer-main {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr;
+    gap: 30px;
+    padding-bottom: 60px;
+}
+
+/* Titles */
+.abt-footer-title {
+    font-size: 24px;
+    color: #2C2354;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+/* Logo & Brand */
+.abt-navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+.abt-paw-icon {
+    width: 35px;
+    height: auto;
+     color: #2C2354 !important;
+     filter: brightness(0) invert(1);
+     transition: transform 0.3s ease;
+    
+}
+.abt-navbar-brand:hover .abt-paw-icon {
+    opacity: 0.8;
+    transform: scale(1.1);
+}
+
+.abt-brand-name {
+    font-size: 32px;
+    color: white;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Lists */
+.abt-link-list, .abt-contact-list, .abt-social-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.abt-link-list li, .abt-contact-list li, .abt-social-links li {
+    margin-bottom: 12px;
+}
+
+.abt-link-list li a, .abt-social-links li a {
+    text-decoration: none;
+    color: #20193f;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.abt-link-list li a:hover, .abt-social-links li a:hover {
+    color: white;
+    padding-left: 8px;
+}
+
+.abt-arrow {
+    font-size: 10px;
+    color: #2C2354;
+    cursor: pointer;
+}
+
+/* Contact Specific */
+.abt-contact-list li {
+    display: flex;
+    gap: 15px;
+    color: #2C2354;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.abt-icon {
+    font-size: 18px;
+    color: #2C2354;
+    margin-top: 4px;
+}
+
+/* Bottom Bar */
+.abt-footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 30px;
+    border-top: 1px solid rgba(44, 35, 84, 0.2);
+    width: 100%;
+}
+
+.abt-copyright {
+    font-size: 14px;
+    color: #2C2354;
+}
+
+.abt-bottom-nav {
+    display: flex;
+    gap: 25px;
+}
+
+.abt-bottom-nav a {
+    text-decoration: none;
+    color: #2C2354;
+    font-size: 14px;
+}
+
+.abt-bottom-nav a:hover {
+    color: white;
+}
+
+/* Mobile Responsive */
+@media (max-width: 1024px) {
+    .abt-footer-main {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .abt-footer-main {
+        grid-template-columns: 1fr;
+    }
+    .abt-footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}

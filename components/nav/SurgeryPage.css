@@ -1,0 +1,409 @@
+
+
+.surgery-page {
+  background: #f4f1ff;
+  padding-bottom: 60px;
+}
+
+.gap {
+  height: 60px;
+}
+
+.hero-content {
+  margin-left: 950px;
+margin-top: 120px;
+  padding: 20px;
+  border-radius: 12px;
+  color: #2D2355;
+  font-size: 18px;
+}
+
+/* TITLE */
+.section-title {
+  text-align: center;
+  font-size: 28px;
+  
+}
+
+/* GRID */
+.image-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+  padding: 0 60px;
+}
+
+/* CARD */
+.image-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+}
+
+.image-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.image-card h4 {
+  margin: 15px 0 10px;
+  font-size: 18px;
+}
+
+.details-text {
+  padding: 0 15px 15px;
+  font-size: 14px;
+  color: #555;
+  animation: fadeIn 0.4s ease;
+}
+
+/* DOCTORS LIST */
+.doctor-list {
+  list-style: none;
+  padding: 0;
+  text-align: center;
+}
+
+.doctor-list li {
+  font-size: 18px;
+  margin: 12px 0;
+  opacity: 0;
+  animation: slideUp 0.6s forwards;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+
+/* DOCTOR STRIP */
+.doctor-strip {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 0 80px;
+}
+
+/* EACH DOCTOR ROW */
+.doctor-item {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 16px;
+  padding: 14px 20px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  opacity: 0;
+  animation: slideFade 0.6s forwards;
+}
+
+/* IMAGE */
+.doctor-item img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 20px;
+  border: 3px solid #e5ddff;
+}
+
+/* INFO */
+.doctor-info h4 {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.doctor-info p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #666;
+}
+
+/* ANIMATION */
+@keyframes slideFade {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+
+
+/* BUTTON */
+.more-btn {
+  margin: 15px auto 20px;
+  padding: 10px 22px;
+  background: #7b61ff;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.more-btn:hover {
+  background: #684df5;
+}
+
+/* DETAILS */
+.details-text {
+  padding: 0 18px;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.4;
+  animation: fadeIn 0.3s ease;
+}
+
+/* IMAGE CARD SAME FOR DOG & CAT */
+.image-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+/* TITLE ROW */
+.title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 18px 5px;
+}
+
+.title-row h4 {
+  margin: 0;
+  font-size: 18px;
+}
+
+/* SMALL BUTTON */
+.more-btn.small {
+  padding: 6px 14px;
+  font-size: 12px;
+  border-radius: 18px;
+}
+
+
+
+.surgery-section {
+  margin-bottom: 70px;
+}
+
+.title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 18px 5px;
+}
+
+
+.dc{
+  font-size: 32px;
+color: #2D2355;
+margin-bottom: 50px;
+}
+
+
+.cs{
+    font-size: 32px;
+color: #2D2355;
+margin-bottom: 50px;
+}
+
+
+.ose{
+
+      font-size: 32px;
+color: #2D2355;
+margin-bottom: 30px;
+}
+.dg{
+  margin-bottom: 10px;
+}
+
+.p{
+  font-size: 17px;
+  margin-top: 5px;
+}
+
+
+/* DOCTOR CARD GRID */
+.doctor-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  padding: 0 80px;
+   
+}
+
+.dg{
+   margin-top: 20px;
+    margin-bottom: 10px;
+}
+/* DOCTOR CARD */
+.doctor-card {
+  background: white;
+  border-radius: 20px;
+  padding: 25px 20px;
+  text-align: center;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+  opacity: 0;
+  animation: fadeUp 0.6s ease forwards;
+  transition: transform 0.3s ease;
+
+}
+
+.doctor-card:hover {
+  transform: translateY(-8px);
+}
+
+/* IMAGE WRAP */
+.doctor-img-wrap {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid #e5ddff;
+  
+}
+
+/* IMAGE ANIMATION */
+.doctor-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.doctor-card:hover img {
+  transform: scale(1.12);
+}
+
+/* INFO */
+.doctor-card-info h4 {
+  margin: 10px 0 4px;
+  font-size: 18px;
+  color: #333;
+}
+
+.doctor-card-info p {
+  margin: 0;
+  font-size: 14px;
+  color: #666;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+.surgery-section {
+  margin: 100px 0; /* unified spacing */
+}
+
+.surgery-hero {
+  height: 380px;
+  background-size: cover;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero-content {
+  padding: 30px 40px;
+  border-radius: 16px;
+  text-align: center;
+  max-width: 600px;
+}
+
+
+
+
+/* GRID – landscape row wise */
+.doctors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 40px;
+  padding: 0 80px;
+  text-align: center;
+}
+
+/* EACH ITEM */
+.doctor-item-simple {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* IMAGE */
+.doctor-img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #7b61ff;
+  margin-bottom: 12px;
+  animation: floatImg 3s ease-in-out infinite;
+}
+
+/* NAME */
+.doctor-item-simple h4 {
+  margin: 4px 0;
+  font-size: 18px;
+  color: #222;
+}
+
+/* DETAILS */
+.doctor-item-simple p {
+  margin: 0;
+  font-size: 14px;
+  color: #666;
+}
+
+/* IMAGE ANIMATION */
+@keyframes floatImg {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
+
+

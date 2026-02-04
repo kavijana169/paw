@@ -1,0 +1,71 @@
+/* =======================
+   MINI CART (NAVBAR)
+======================= */
+
+.mini-cart {
+  position: absolute;
+  right: 30px;
+  top: 70px;
+  width: 320px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  padding: 15px;
+  z-index: 999;
+}
+
+.mini-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.mini-item img {
+  border-radius: 8px;
+}
+
+.mini-item p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.mini-item button {
+  background: transparent;
+  border: none;
+  color: red;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.mini-cart h4 {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.mini-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.mini-actions button {
+  flex: 1;
+  margin: 0 5px;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.mini-actions button:first-child {
+  background: #fff;
+  border: 2px solid #ff4c4c;
+  color: #ff4c4c;
+}
+
+.mini-actions button:last-child {
+  background: #ff4c4c;
+  color: #fff;
+}

@@ -1,0 +1,169 @@
+.cart-wrapper {
+  width: 90%;
+  max-width: 900px;
+  margin: 30px auto;
+  font-family: Arial, sans-serif;
+  margin-top: 100px;
+}
+.yc{
+  color: #2C2353;
+  font-weight: bolder;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.empty-cart {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 30px;
+}
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.cart-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 0.5fr;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.cart-row.header {
+  font-weight: bold;
+  border-bottom: 2px solid #333;
+}
+
+.product {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.product img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.qty-box {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.qty-box button {
+  width: 25px;
+  height: 25px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.remove-btn {
+  background: #2C2353;
+  border: none;
+  padding: 5px;
+  cursor: pointer;
+  color: white;
+  border-radius: 3px;
+  font-weight: bolder;
+  font-size: medium;
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+.cart-totals {
+  text-align: right;
+  margin-top: 20px;
+}
+
+.totals-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.checkout-btn {
+  padding: 10px 20px;
+  background: #2C2353;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bolder;
+  font-size: 14px;
+}
+
+.checkout-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.checkout-box {
+  background: white;
+  padding: 20px;
+  width: 90%;
+  max-width: 400px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.checkout-box input,
+.checkout-box textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.confirm-btn {
+  padding: 10px;
+  background: #2C2353;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.close-btn {
+  padding: 10px;
+  background: #999;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.cod {
+  font-size: 14px;
+  color: #2C2353;
+  text-align: center;
+}
+.swal-nyan-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.swal-nyan {
+  width: 120px;
+  image-rendering: pixelated;
+}
+

@@ -1,0 +1,153 @@
+.petcare-container {
+  padding: 40px 20px;
+  background: #fafafa;
+  margin-top: 60px;
+}
+
+.petcare-title {
+  text-align: center;
+  font-size: 38px;
+  font-weight: 600;
+  color: #2C2353;
+}
+
+.petcare-subtitle {
+  text-align: center;
+color: #2C2353;
+  margin-bottom: 40px;
+  margin-top: 10px;
+}
+
+.petcare-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  color: #2C2353;
+}
+
+.petcare-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(14px);
+  border-radius: 24px;
+  padding: 18px;
+  transition: all 0.35s ease;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.4);
+}
+
+.petcare-card::before {
+  content: "";
+  position: absolute;
+  inset: 1;
+ 
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.petcare-card:hover::before {
+  opacity: 1;
+}
+
+.petcare-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+   background: linear-gradient(
+    120deg,
+    #c1b6f4,
+    #6a5bac
+  );
+}
+
+
+
+.petcare-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 15px;
+  
+}
+
+.see-plans {
+  margin: 15px 0;
+color: #2C2353;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.plan-table {
+  background: #f7f7f7;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 15px;
+  color: #46378a;
+}
+
+.table-head,
+.table-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  text-align: center;
+  padding: 8px 0;
+}
+
+.table-head {
+  font-weight: 600;
+  border-bottom: 1px solid #ddd;
+}
+
+.table-row {
+  font-size: 14px;
+}
+
+.book-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 30px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s;
+}
+
+.pcb{
+ color: #2C2353 ;
+}
+#pc {
+  background:  #7461ca  ; 
+    backdrop-filter: blur(6px);
+    color: white;
+}
+
+#pc:hover {
+  background: linear-gradient(
+  #2C2353
+  );
+  color: #fff;
+  transform: scale(1.05);
+}
+
+.plan-table {
+  background: white;
+  border-radius: 16px;
+  padding: 14px;
+  margin-top: 12px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+}
+
+.table-head {
+  font-weight: 600;
+  color: #2C2353;
+  border-bottom: 1px dashed #ddd;
+
+ 
+}
+
+.petcare-booking-container{
+  background-color: #afa0ee;
+}
+
+

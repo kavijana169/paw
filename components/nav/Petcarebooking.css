@@ -1,0 +1,256 @@
+.petcare-main {
+  display: flex;
+  padding: 50px;
+  background: #f5f5f5;
+  gap: 40px;
+  margin-top: 50px;
+}
+
+/* LEFT */
+.petcare-left {
+  width: 50%;
+  margin-left: 80px;
+}
+
+.petcare-left h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #2B2352;
+}
+
+.desc {
+  margin: 20px 0;
+  color: #555;
+  max-width: 420px;
+   color: #2B2352;
+}
+
+.action-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.service-btn {
+  background:#a28ff5 ;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.service-btn:hover{
+  background-color: #2B2352;
+}
+
+.call-text {
+  color: #231c44;
+  font-size: 14px;
+}
+
+/* PET CARDS */
+.pet-list {
+  display: flex;
+  gap: 20px;
+}
+
+.pet-card {
+  width: 160px;
+  padding: 20px;
+  border-radius: 24px;
+  text-align: center;
+}
+
+.pet-card img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.pet-card h4 {
+  font-size: 14px;
+   color: #231c44;
+}
+
+.price {
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* card colors */
+.yellow { background: #a28ff5 ; }
+.pink { background: #a28ff5; }
+
+
+/* RIGHT */
+.petcare-right {
+  width: 50%;
+  background: #a28ff5;
+  border-radius: 40px;
+  position: relative;
+  padding: 30px;
+  margin-right: 80px;
+}
+
+.big-img img {
+  width: 100%;
+  border-radius: 30px;
+}
+
+/* round images */
+.mini-img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.mini-img.top {
+  top: 10px;
+  right: 60px;
+}
+
+.mini-img.mid {
+  top: 300px;
+  left: 20px;
+
+}
+
+/* paw */
+.paw {
+  position: absolute;
+  bottom: 140px;
+  right: 40px;
+  font-size: 36px;
+}
+
+/* text bottom */
+.right-text {
+  position: absolute;
+  bottom: 30px;
+  right: 30px;
+  font-size: 14px;
+  max-width: 240px;
+  color: #555;
+}
+
+
+
+.petcare-booking-container {
+  max-width: 420px;
+  margin: 60px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.petcare-booking-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.petcare-form input,
+.petcare-form select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.book-btn {
+  width: 100%;
+  padding: 12px;
+  background: #6c4cff;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.book-btn:hover {
+  background: #583bdc;
+}
+
+
+/* ROUND IMAGE FLOAT ANIMATION */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.mini-img {
+  animation: float 4s ease-in-out infinite;
+}
+
+/* different speed for variation */
+.mini-img.top {
+  animation-duration: 3.5s;
+}
+
+.mini-img.mid {
+  animation-duration: 5s;
+}
+
+
+
+/* SCROLL REVEAL ANIMATION */
+.reveal {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.service-btn {
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.service-btn:hover {
+  transform: scale(1.05);
+}
+
+
+.pet-card {
+  transition: transform 0.3s ease;
+}
+
+.pet-card:hover {
+  transform: translateY(-8px);
+}
+
+
+
+@keyframes zoomInOut {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.03);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.big-img img {
+  animation: zoomInOut 6s ease-in-out infinite;
+}

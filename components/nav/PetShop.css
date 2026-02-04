@@ -1,0 +1,112 @@
+/* Layout Alignment */
+.petshop-main-layout {
+    display: flex;
+    margin-top: 90px; /* Navbar height-ku keela nalla thalli irukum */
+    padding: 30px 6%;
+    background: #ffffff;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Sidebar Section */
+.pet-sidebar {
+    width: 250px;
+    padding-right: 25px;
+    border-right: 1px solid #f0f0f0;
+}
+
+.sidebar-title { font-size: 32px; font-weight: 700; margin-bottom: 25px; color: #2C2354; }
+.group-title { font-size: 13px; color: #2C2354; letter-spacing: 1px; margin-bottom: 20px; border-bottom: 1px solid #eee; padding-bottom: 8px; }
+
+.filter-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    font-size: 15px;
+    color: #2C2354;
+}
+
+.filter-label input[type="radio"] { accent-color: #2C2354; width: 16px; height: 16px; }
+
+.reset-btn {
+    margin-top: 20px;
+    padding: 10px;
+    width: 100%;
+    border: 1px solid #ddd;
+    background: #2C2354;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+    color: white;
+}
+
+.reset-btn:hover { background: #A36EFF; color: #fff; border-color: #333; }
+
+/* Product Grid */
+.pet-catalog-area { flex: 1; padding-left: 45px; }
+
+.pet-products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px;
+}
+
+/* Product Card & Square Image */
+.pet-card { text-align: center; }
+
+.pet-img-box {
+    background: #f7f7f7;
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 1/1; /* Square shape fix */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 2px;
+}
+
+.product-img { width: 85%; height: 85%; object-fit: contain; transition: 0.5s; border-radius: 0; }
+.hot-tag { position: absolute; top: 12px; left: 12px; background: #A36EFF; color: #fff; padding: 2px 8px; font-size: 10px; font-weight: bold; }
+
+/* Hover Mask visibility */
+.pet-hover-mask {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background: #fff;
+    display: flex;
+    padding: 10px 18px;
+    gap: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    opacity: 0;
+    z-index: 10;
+}
+
+.pet-card:hover .pet-hover-mask { opacity: 1; transform: translateX(-50%) translateY(0); }
+.pet-card:hover .product-img { transform: scale(1.08); }
+
+.p-icon { background: none; border: none; cursor: pointer; font-size: 19px; color: #333; display: flex; transition: 0.2s; }
+.p-icon:hover { color: #A36EFF; }
+.p-sep { width: 1px; height: 20px; background: #eee; }
+
+/* Text Details */
+.p-name { margin-top: 18px; font-size: 16px; font-weight: 700; color: #222; }
+.pet-stars { color: #A36EFF; font-size: 11px; margin: 6px 0; }
+.pet-stars .off { color: #e0e0e0; }
+.pet-price { font-weight: 700; font-size: 17px; color: #2B2252; }
+
+/* Pagination Styling */
+.pet-pagination { display: flex; justify-content: center; gap: 10px; margin-top: 60px; }
+.pet-pagination button {
+    width: 42px; height: 42px; border: 1px solid #eee; background: #fff;
+    cursor: pointer; color: #A36EFF; font-weight: bold; transition: 0.3s;
+}
+.pet-pagination button.active, .pet-pagination button:hover { background: #2B2252; color: #fff; border-color: #2B2252; }
+
+/* Mobile View */
+@media (max-width: 1200px) { .pet-products-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .pet-products-grid { grid-template-columns: repeat(1, 1fr); } .petshop-main-layout { flex-direction: column; } .pet-sidebar { width: 100%; border-right: none; margin-bottom: 40px; } }

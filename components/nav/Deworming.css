@@ -1,0 +1,297 @@
+.content-page {
+  /* background: linear-gradient(
+    180deg,
+    #b2aace83 0%,
+    #8f81c0 45%,
+    #6a54b9 100%
+  ); */
+  padding: 30px 20px 60px;
+  font-family: "Poppins", sans-serif;
+  margin-top: 70px;
+}
+
+
+/* TOP DOG & CAT IMAGES */
+.top-images {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.top-images img {
+  width: 48%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 22px;
+}
+
+/* MAIN HEADING */
+.dw {
+  text-align: center;
+  font-size: 34px;
+  font-weight: 800;
+  color: #2D2455;
+  margin: 30px 0 40px;
+}
+
+/* SECTION HEADINGS */
+.content-page h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #2b2353;
+  margin: 35px 0 18px;
+}
+
+/* LIST STYLE (IMAGE + TEXT) */
+.list-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+.list-item span,
+.list-item p {
+  line-height: 1.5;
+}
+
+
+.list-item img {
+  width: 34px;
+  height: 34px;
+  margin-top: 4px;
+}
+
+.list-item p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #444;
+  margin: 0;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .top-images {
+    flex-direction: column;
+  }
+
+  .top-images img {
+    width: 100%;
+    height: 220px;
+  }
+
+  .dw {
+    font-size: 26px;
+  }
+
+  .content-page h3 {
+    font-size: 19px;
+  }
+}
+
+
+
+/* TOP SCHEDULE SECTION */
+.schedule-banner {
+  margin-bottom: 60px;
+
+}
+
+/* HEADING */
+.schedule-heading {
+  text-align: center;
+  font-size: 42px;
+  font-weight: 800;
+  color: #2D2455;
+  margin-bottom: 30px;
+}
+
+/* ROW LAYOUT */
+.schedule-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* SIDE IMAGES */
+.schedule-side-img {
+  width: 20%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 22px;
+}
+
+/* CALENDAR FLOW */
+.calendar-flow {
+  width: 55%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px 22px;
+}
+
+/* CALENDAR ITEM */
+.calendar-item {
+  width: 120px;
+  height: 100px;
+  background: #ffffff;
+  border-radius: 16px;
+  border-top: 12px solid #2D2455;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  font-weight: 800;
+  color: #000;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+}
+
+.calendar-item span {
+  font-size: 14px;
+  font-weight: 600;
+  color: #555;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .schedule-row {
+    flex-direction: column;
+  }
+
+  .schedule-side-img {
+    width: 100%;
+    height: 200px;
+  }
+
+  .calendar-flow {
+    width: 100%;
+  }
+
+  .schedule-heading {
+    font-size: 30px;
+  }
+}
+
+
+/* ARROW BASE */
+.arrow {
+  width: 40px;
+  height: 40px;
+  position: relative;
+}
+
+/* RIGHT ARROW */
+.arrow.right::after {
+  content: "➜";
+  font-size: 45px;
+  color: #2D2455;
+  margin-left: 40px;
+  margin-top: 100px;
+}
+
+/* LEFT ARROW */
+.arrow.left::after {
+  content: "⬅";
+  font-size: 50px;
+  color: #2D2455; 
+  margin-right: 40px;
+  margin-top: 100px;
+}
+
+/* DOWN CURVE FEEL */
+.arrow.down::after {
+  content: "⤵";
+  font-size: 70px;
+  color: #2D2455;
+  margin-top: 150px;
+}
+
+/* ALIGNMENT FIX */
+.arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+.cat{
+     object-position: top;
+     
+}
+.de{
+    text-align: center;
+}
+.dee{
+    margin-left: 500px !important;
+}
+.deli{
+    margin-left: 520px;
+  font-size: 20px;
+}
+.del{
+    margin-left: 550px;
+  font-size: 20px;
+}
+
+
+/* SCROLL ANIMATION */
+.reveal {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 0.9s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+
+/* DOG & CAT IMAGE – CUSTOM SHAPE */
+.schedule-side-img {
+  width: 20%;
+  height: 240px;
+  object-fit: cover;
+
+  /* organic blob shape */
+  border-radius: 58% 42% 65% 35% / 45% 55% 45% 55%;
+
+  box-shadow: 0 15px 35px rgba(0,0,0,0.18);
+
+  animation: floatImg 4s ease-in-out infinite;
+  transition: transform 0.6s ease;
+}
+
+/* CAT image slightly different shape */
+.schedule-side-img.cat {
+  border-radius: 40% 60% 35% 65% / 60% 40% 60% 40%;
+}
+
+/* SCROLL REVEAL + SCALE */
+.schedule-side-img.reveal {
+  opacity: 0;
+  transform: translateY(60px) scale(0.9);
+}
+
+.schedule-side-img.reveal.active {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* FLOAT ANIMATION */
+@keyframes floatImg {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+

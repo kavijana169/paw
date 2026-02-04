@@ -1,0 +1,284 @@
+.contact-page-body {
+    background-color: #f1ede8; /* Banner texture color */
+}
+
+/* --- BANNER STYLE --- */
+.contact-banner {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png'); /* Texture effect */
+    background-color: #f1ede8;
+}
+
+.contact-banner-content h1 {
+    font-size: 80px;
+    color: #2C2354;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.contact-breadcrumb {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #2C2354;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.contact-breadcrumb a {
+    text-decoration: none;
+    color: #997ad4cd;
+}
+
+.contact-separator { color: #ccc; }
+.contact-current { color: #2C2354; font-weight: bold; }
+
+/* --- FOOTER UNIQUE PREFIX: con- --- */
+.con-footer-wrapper {
+    background-color: #b7a1e0cd;
+    background-image: url('https://www.transparenttextures.com/patterns/paws.png');
+    padding: 60px 0 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.con-footer-inner { width: 90%; max-width: 1200px; }
+
+.con-footer-main {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr;
+    gap: 20px;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    padding-bottom: 40px;
+}
+
+.con-footer-title {
+    font-family: 'Oswald', sans-serif;
+    color: #2C2354;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.con-link-list { list-style: none; padding: 0; }
+.con-link-list li { margin-bottom: 10px; }
+.con-link-list a { 
+    text-decoration: none; 
+    color: #2C2354; 
+    display: flex; 
+    align-items: center; 
+    gap: 5px;
+    font-size: 15px;
+}
+
+/* WHITE LOGO FILTER */
+.con-paw-icon {
+    width: 35px;
+    filter: brightness(0) invert(1);
+    margin-right: 10px;
+}
+
+.con-brand-name {
+    font-size: 30px;
+    color: #2C2354;
+    font-weight: bold;
+}
+
+.con-footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    font-size: 14px;
+    color: #2C2354;
+}
+
+.con-bottom-nav { display: flex; gap: 20px; }
+.con-bottom-nav a { text-decoration: none; color: #2C2354; }
+
+
+
+/* Section 2: Map Container */
+.contact-map-section {
+    padding: 60px 0; /* Mela keela space kaaga */
+    display: flex;
+    justify-content: center;
+    background-color: white; /* Banner-oda athe textured background */
+}
+
+.map-container {
+    width: 95%; /* Screenshot-la irukura maatheri side-la gap vida */
+    max-width: 1400px; /* Map-ku suthi white frame vara */
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1); /* Light-ah oru shadow */
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.map-container iframe {
+    display: block;
+    /* Map-oda color-ai light-ah greyish-ah matha (Optional - if needed) */
+    /* filter: grayscale(20%) contrast(110%); */
+}
+
+
+
+
+/* Section 3: get in touch */
+
+/* Container and Background */
+.git-section {
+    background-color: #f1ede8; /* Paper texture color */
+    background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+    padding: 100px 4%; /* Side padding kuraichu left corner-ku move panniyachu */
+    font-family: 'Oswald', sans-serif;
+}
+
+.git-container {
+    display: flex;
+    max-width: 1400px;
+    margin: 0 auto;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+/* --- LEFT SIDE CONTENT --- */
+.git-left {
+    flex: 0.8; /* Left side content narrow aakki left-ku thalliyachu */
+}
+
+.git-title {
+    font-size: 55px;
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: 25px;
+    color: #2A2251;
+    letter-spacing: 2px;
+    margin-right: 80px;
+}
+
+.git-desc {
+    font-family: sans-serif;
+    color: #2A2251;
+    line-height: 1.6;
+    margin-bottom: 50px;
+    font-size: 15px;
+}
+
+/* Icon on Top, Text Below Layout */
+.git-info-row {
+    display: flex;
+    gap: 60px; /* Rendu column-ku naduvula gap */
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column; /* Icon mela, text keela vara idhu thaan mukkiyam */
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.git-icon {
+    font-size: 40px;
+    color: #a36eff; /* Screenshot-la irukura brown shade */
+    transform: rotate(-10deg); /* Slight tilt for style */
+margin-bottom: 10px;}
+
+.info-text h3 {
+    font-size: 24px;
+    font-weight: 400;
+    margin-bottom: 8px;
+    color: #2A2251;
+}
+
+.info-text p {
+    font-family: sans-serif;
+    color:#2A2251;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* --- RIGHT SIDE FORM --- */
+.git-right {
+    flex: 1.2;
+    background: #ffffff;
+    padding: 60px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+}
+
+.git-form-row {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.git-form input, 
+.git-form textarea {
+    width: 100%;
+    padding: 15px 0;
+    border: none;
+    border-bottom: 1px solid #e0e0e0;
+    font-family: sans-serif;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.git-form input:focus, 
+.git-form textarea:focus {
+    border-bottom: 1px solid #a36eff;
+}
+
+/* Message Box */
+.git-form textarea {
+    margin-top: 10px;
+    resize: none;
+}
+
+/* Captcha Styling */
+.captcha-container {
+    margin: 30px 0;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-family: sans-serif;
+}
+
+.captcha-container label {
+    font-weight: bold;
+    color: #a36eff;
+}
+
+.captcha-container input {
+    width: 100px !important;
+    text-align: center;
+    border: 1px solid #a36eff !important;
+    padding: 10px !important;
+}
+
+/* Button */
+.git-btn {
+    background-color: #a36eff ;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.4s;
+    letter-spacing: 1px;
+}
+
+.git-btn:hover {
+    background-color: #2A2251;
+    box-shadow: 0 5px 15px rgba(68, 45, 158, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .git-container { flex-direction: column; }
+    .git-info-row { gap: 30px; }
+}
